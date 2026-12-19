@@ -67,24 +67,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/AllstaRawR/TheMethod/refs/heads/main/TheMethod_WabbajackGallery.JPG",
       "readme": "https://github.com/AllstaRawR/TheMethod/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/The Method to Madness.wabbajack_5e1cebc8-d906-4298-8d5e-1ed5bb6b3ab8",
+      "download": "https://authored-files.wabbajack.org/The Method to Madness.wabbajack_a3d1c265-a28e-4773-840f-47a3fdeb2178",
       "machineURL": "TheMethod",
       "discordURL": "https://discord.gg/ag6FSESCK6",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "uLllAMMS7wg=",
-      "Size": 833750640,
-      "NumberOfArchives": 1574,
-      "SizeOfArchives": 90698028087,
-      "NumberOfInstalledFiles": 318839,
-      "SizeOfInstalledFiles": 189389636778,
-      "TotalSize": 280087664865
+      "Hash": "GIVZLMVgxO8=",
+      "Size": 841480661,
+      "NumberOfArchives": 1571,
+      "SizeOfArchives": 90921760429,
+      "NumberOfInstalledFiles": 320113,
+      "SizeOfInstalledFiles": 189624675205,
+      "TotalSize": 280546435634
     },
-    "version": "0.8.4",
+    "version": "0.8.5",
     "dateCreated": "2024-10-11T00:29:21.3353955Z",
-    "dateUpdated": "2026-12-19T00:23:34.0140845Z",
+    "dateUpdated": "2026-12-19T10:05:17.0737098Z",
     "repositoryName": "FILFY"
   }
 ]
